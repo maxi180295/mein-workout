@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mein Workout</title>
+<meta name="claude:search" content="Persönliches Trainingstagebuch auf Deutsch für Brust-, Rücken- und Beintage im Fitnessstudio. Führt Satz für Satz durchs Training, mit grün markiertem Live-Modus, Pausenring, Zurückstellen und Tauschen von Übungen, Gewichtsvorschlägen, Anleitungen und einer Körperkarte. Dunkler Look mit roten, blauen und gelben Flächen wie Hantelscheiben. Auch: Gym-App, Workout-Tracker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="app"><p class="pad">Dein Training wird geladen …</p></main>
+<div id="bar" hidden></div>
+<nav id="nav" aria-label="Bereiche">
+<a href="#training"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M6 9v11h12V9"/></svg>Übersicht</a><a href="#uebungen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Übungen</a><a href="#muskeln"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><path d="M5 10h14M9 10v6l-1 5M15 10v6l1 5"/></svg>Muskeln</a><a href="#verlauf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7"/></svg>Verlauf</a>
+</nav>
+<dialog id="dlg" aria-label="Details"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
